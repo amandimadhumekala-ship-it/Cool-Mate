@@ -1,0 +1,180 @@
+.navbar {
+  position: fixed; /* Fix the Navbar at the top of the screen */
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #fff; /* Adjust as needed for your design */
+  z-index: 1000; /* Ensure the Navbar is above other content */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Add a shadow for visual separation */
+
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 20px;
+}
+
+.navbar .logo{
+  background-color: #fff;
+}
+
+.navbar-menu-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  
+
+}
+
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  
+}
+
+
+.cart-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.cart-icon img {
+  width: 24px;
+  height: 24px;
+}
+
+.dot {
+  position: absolute;
+  top: -5px; /* Adjust to position the dot correctly */
+  right: -5px; /* Adjust to position the dot correctly */
+  background: red;
+  color: white;
+  font-size: 12px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 6px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.sign-in-button {
+  background-color: #4CAF50; /* Example color */
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.login-button {
+  background-color: #f3f4f3; /* Example color */
+  color: green;
+  border: 1px solid green;
+  padding: 8px 25px;
+  border-radius:25px;
+  cursor: pointer;
+}
+
+/* .sign-in-button:hover {
+  background-color: #45a049;
+} */
+
+.login-button:hover {
+  background-color: #e5fae6;
+}
+
+.navbar-toggle {
+  display: none; /* Show only in mobile view */
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  
+}
+
+
+.bar {
+  height: 3px;
+  width: 25px;
+  background-color: #000;
+}
+
+@media (max-width: 768px) {
+  .navbar-content {
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .navbar-menu-wrapper {
+    display: none; /* Hide by default in mobile view */
+    flex-direction: column;
+    gap: 10px;
+    background-color: #fff;
+    position: absolute;
+    top: 60px; /* Adjust for Navbar height */
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    border-top: 1px solid #ccc;
+    padding: 15px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional shadow */
+  }
+
+  .navbar-menu-wrapper.active {
+    display: flex; /* Show the wrapper when active */
+    
+  }
+
+  .navbar-menu {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar-toggle {
+    display: flex; /* Show toggle button in mobile view */
+  }
+
+  .sign-in-button {
+    align-self: flex-start; /* Align button to the left */
+    margin-top: 10px; /* Add spacing for better layout */
+  }
+}
+
+.navbar li {
+  cursor: pointer;
+}
+
+
+
+.navbar li.active {
+  padding-bottom: 2px;
+  border-bottom: 2px solid black;
+
+}
+
+/* Hover text color */
+.navbar-menu li:hover {
+  color: #4CAF50;
+}
+
+
+
+/* Animate underline on hover */
+.navbar-menu li:hover::after {
+  width: 100%;
+}
+
+/* Keep underline for active item */
+.navbar-menu li.active::after {
+  width: 100%;
+}
+
+
+  
